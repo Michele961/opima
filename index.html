@@ -2,20 +2,131 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OPIMA</title>
-<style>
-  body { margin: 0; min-height: 100vh; display: grid; place-content: center; text-align: center; background: #07080e; color: #e9e2d2; font: 17px/1.6 system-ui, sans-serif; }
-  main { padding: 32px 20px; max-width: 32rem; }
-  h1 { color: #f4b944; letter-spacing: .12em; font-size: 2.4rem; margin: 0; }
-  a { color: #7fe3f0; display: inline-block; padding: 12px 16px; }
-</style>
+<script>if(!location.hash&&!/^it/i.test(navigator.language||'it'))location.replace('/en/')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OPIMA · Strappa le armi ai giganti</title>
+<meta name="description" content="Un gigante porta addosso le armi di chi ha battuto. Anche le tue: riprendile. Un gioco per Android, in prova chiusa.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://spoliaopima.app/">
+<link rel="alternate" hreflang="it" href="https://spoliaopima.app/">
+<link rel="alternate" hreflang="en" href="https://spoliaopima.app/en/">
+<link rel="icon" href="/figure/icona-64.png" type="image/png">
+<link rel="apple-touch-icon" href="/figure/icona-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OPIMA">
+<meta property="og:title" content="OPIMA · Strappa le armi ai giganti">
+<meta property="og:description" content="Un gigante porta addosso le armi di chi ha battuto. Anche le tue: riprendile. Un gioco per Android, in prova chiusa.">
+<meta property="og:url" content="https://spoliaopima.app/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:image" content="https://spoliaopima.app/figure/collegamento.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Il volto di un gigante nero, con le corna e due occhi d’oro accesi, che ti guarda dal buio">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/caratteri/Tektur.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/stile.css">
 </head>
 <body>
+<a class="salta" href="#armi">Vai al contenuto</a>
+<a class="lingua" href="/en/" hreflang="en" lang="en">English</a>
+
+<header class="apertura">
+  <div class="volto">
+    <picture>
+      <source media="(max-width: 700px)" type="image/avif" srcset="/figure/volto-m.avif">
+      <source media="(max-width: 700px)" srcset="/figure/volto-m.webp">
+      <source type="image/avif" srcset="/figure/volto.avif">
+      <img src="/figure/volto.webp" width="2377" height="1600" alt="Il volto di un gigante nero, con le corna e due occhi d’oro accesi, che ti guarda dal buio" fetchpriority="high">
+    </picture>
+    <picture>
+      <source media="(max-width: 700px)" type="image/avif" srcset="/figure/occhi-m.avif">
+      <source media="(max-width: 700px)" srcset="/figure/occhi-m.webp">
+      <source type="image/avif" srcset="/figure/occhi.avif">
+      <img class="occhi" src="/figure/occhi.webp" width="1137" height="860" alt="">
+    </picture>
+  </div>
+  <h1 class="nome"><img src="/figure/opima-spente.webp" width="905" height="216" alt=""><img class="accese" src="/figure/opima-accese.webp" width="905" height="216" alt="OPIMA"></h1>
+  <p class="frase">Strappa le armi ai giganti.<br>Quello che strappi è tuo.</p>
+  <a class="tasto" href="#prova">Vuoi provarlo?</a>
+</header>
+
 <main>
-<h1>OPIMA</h1>
-<p>Strappa le armi ai giganti e montale sulla tua nave.<br><span lang="en">Tear weapons off giants and mount them on your ship.</span></p>
-<p><a href="privacy/">Privacy</a></p>
+  <section class="colpo duello" id="armi">
+    <picture>
+      <source media="(max-aspect-ratio: 1/1)" type="image/avif" srcset="/figure/duello-m.avif" width="840" height="898">
+      <source media="(max-aspect-ratio: 1/1)" srcset="/figure/duello-m.webp" width="840" height="898">
+      <source type="image/avif" srcset="/figure/duello.avif">
+      <img src="/figure/duello.webp" width="1920" height="1080" alt="Una nave piccola, dal contorno ciano, davanti al gigante che riempie lo schermo: ha due armi addosso e spara" loading="lazy">
+    </picture>
+    <div class="parole">
+      <h2>Ha le tue armi</h2>
+      <p>Un gigante porta addosso le armi di chi ha battuto. Anche le tue: riprendile.</p>
+    </div>
+  </section>
+
+  <section class="colpo strappo">
+    <picture>
+      <source media="(max-aspect-ratio: 1/1)" type="image/avif" srcset="/figure/strappo-m.avif" width="840" height="840">
+      <source media="(max-aspect-ratio: 1/1)" srcset="/figure/strappo-m.webp" width="840" height="840">
+      <source type="image/avif" srcset="/figure/strappo.avif">
+      <img src="/figure/strappo.webp" width="1920" height="1080" alt="La nave tira una catena tesa: un’arma rosa si stacca dal braccio del gigante, fra schegge e brace" loading="lazy">
+    </picture>
+    <div class="parole">
+      <h2>Strappa.<br>È tuo.</h2>
+      <p>Avvicinati. Aspetta che si apra, e colpisci forte. L’arma si stacca, e da quel momento la usi tu.</p>
+    </div>
+  </section>
+
+  <section class="colpo nave">
+    <picture>
+      <source media="(max-aspect-ratio: 1/1)" type="image/avif" srcset="/figure/nave-m.avif" width="840" height="840">
+      <source media="(max-aspect-ratio: 1/1)" srcset="/figure/nave-m.webp" width="840" height="840">
+      <source type="image/avif" srcset="/figure/nave.avif">
+      <img src="/figure/nave.webp" width="1920" height="1018" alt="La stessa nave tre volte, da quasi nuda a piena di armi, e dietro gli occhi del gigante" loading="lazy">
+    </picture>
+    <div class="parole">
+      <h2>Diventi ciò che strappi</h2>
+      <p>Parti quasi senza niente. Finisci con una nave che non avevi mai avuto.</p>
+    </div>
+  </section>
+
+  <section class="fatto">
+    <h2>Si gioca così</h2>
+    <figure>
+      <picture>
+        <source type="image/avif" srcset="/figure/gioco-it.avif">
+        <img src="/figure/gioco-it.webp" width="1400" height="787" alt="Una schermata del gioco: la nave para un attacco, nell’ombra un occhio del gigante la guarda. A destra i pulsanti FUOCO, SCATTO e SCUDO" loading="lazy">
+      </picture>
+    </figure>
+    <ul>
+      <li>Una partita dura pochi minuti.</li>
+      <li>In orizzontale, con due pollici: uno guida, l’altro spara, para, scatta.</li>
+      <li>Funziona senza rete.</li>
+      <li>Niente pubblicità.</li>
+      <li>Per telefoni Android. In italiano e in inglese.</li>
+    </ul>
+  </section>
+
+  <section class="prova" id="prova">
+    <picture class="sguardo">
+      <source type="image/avif" srcset="/figure/sguardo.avif">
+      <img src="/figure/sguardo.webp" width="1137" height="860" alt="" loading="lazy">
+    </picture>
+    <h2>Vuoi provarlo?</h2>
+    <p>OPIMA è in prova chiusa su Google Play. Ti servono un telefono Android e l’indirizzo Google che usi sul Play Store.</p>
+    <p>L’indirizzo lo usiamo solo per invitarti. Quando la prova finisce, lo cancelliamo.</p>
+    <a class="tasto" href="mailto:info@spoliaopima.app?subject=Voglio%20provare%20OPIMA&amp;body=Ciao%2C%20vorrei%20provare%20OPIMA.%0D%0A%0D%0AIl%20mio%20indirizzo%20Google%20%28quello%20del%20Play%20Store%29%3A%20%0D%0AIl%20mio%20telefono%3A%20%0D%0A">Scrivici</a>
+    <p class="piano">Oppure scrivi tu a <a href="mailto:info@spoliaopima.app?subject=Voglio%20provare%20OPIMA&amp;body=Ciao%2C%20vorrei%20provare%20OPIMA.%0D%0A%0D%0AIl%20mio%20indirizzo%20Google%20%28quello%20del%20Play%20Store%29%3A%20%0D%0AIl%20mio%20telefono%3A%20%0D%0A">info@spoliaopima.app</a></p>
+  </section>
 </main>
+
+<footer>
+  <nav>
+    <a href="/privacy/#it">Privacy</a>
+    <a href="/cancella/#it">Cancella i tuoi dati</a>
+    <a href="mailto:info@spoliaopima.app">info@spoliaopima.app</a>
+  </nav>
+  <p>Un gioco di Michele E</p>
+</footer>
 </body>
 </html>
